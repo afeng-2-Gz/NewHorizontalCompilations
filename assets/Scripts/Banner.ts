@@ -22,16 +22,16 @@ export default class Banner {
     static IsWz: boolean = false;//万总华为策略
 
     //健康忠告
-    static Owner: string = `著作权人：厦门市灵玩网络科技有限公司`;              //著作权人
-    static License: string = `登记号：2025SA0185165`;                         //登记号
+    static Owner: string = `著作权人： 厦门魔芋互娱科技有限公司`;              //著作权人
+    static License: string = `登记号：2024SR0928674`;                         //登记号
     static AgeLimit: number = 16;
     Company = Company.厦门格拇科技有限公司;
 
-    private _appId: string = "105993816";
+    private _appId: string = "105993951";
 
-    private _videoId: string = "0a11dddc9eda47b691818dc120dd6a63";
-    private _customId: string = "61342c1255c74090a0418e85afd6c5f5";
-    private _bannerId: string = "f734708bcb99473c843ce8637dd0230d";
+    private _videoId: string = "ef1415ae6fa04c46ab59907b1ef0c4c0";
+    private _customId: string = "4e01819e3c014f989fc9ed088cd27ede";
+    private _bannerId: string = "4933dcb30ed844b5b773ebed6311d4b0";
 
 
     //微信
